@@ -1,0 +1,6 @@
+shoulder.bin (the live 3D shoulder in the shoulder-surgery-alternative.html banner, drawn by assets/js/shoulder-joint-3d.js)
+Baked by scripts/bake-shoulder.mjs from BodyParts3D, (c) The Database Center for Life Science, licensed under
+CC Attribution-Share Alike 2.1 Japan (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en).
+Models: FMA13395 right scapula, FMA13322 right clavicle, FMA23130 right humerus, FMA32544 right supraspinatus,
+FMA32547 right infraspinatus, FMA13414 right subscapularis, FMA32553 right teres minor
+(via github.com/Kevin-Mattheus-Moerman/BodyParts3D). Thinned and repackaged; shapes unchanged otherwise.

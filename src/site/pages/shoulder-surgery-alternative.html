@@ -1,6 +1,6 @@
 
     <!-- HERO: scroll-driven photo + X-ray knee (assets/knee-hero/ — see embed/README-knee-hero.md) -->
-    <section class="msc-knee msc-knee--glass msc-knee--still" style="--still-x:60%" data-msc-knee aria-labelledby="msc-knee-title">
+    <section class="msc-knee msc-knee--glass msc-knee--pro" data-msc-knee data-glass3d data-module="assets/js/shoulder-joint-3d.js?v=8" data-assets="assets/shoulder-hero/" aria-labelledby="msc-knee-title">
       <div class="msc-knee__pin">
         <div class="msc-knee__bg" aria-hidden="true">
           <i style="--x:6%;--y:18%;--s:120px;--t:19s;--dx:30px;--dy:-50px"></i><i style="--x:22%;--y:70%;--s:60px;--t:15s;--dx:-20px;--dy:-30px"></i>
@@ -11,7 +11,7 @@
 
         <div class="msc-knee__stage">
           <div class="msc-knee__photos"><img class="msc-knee__glassimg" src="assets/img/cond/shoulder-surgery-alternative/hero-3d.webp" width="1425" height="900" alt="Hero image: a glowing blue 3D X-ray view of the shoulder joint, with the worn ball-and-socket joint highlighted in red" fetchpriority="high" decoding="async"><canvas class="msc-knee__glass" data-glass-view="hero" aria-hidden="true"></canvas></div>
-          <div class="msc-knee__labels msc-knee__labels--glass" aria-hidden="true"><svg class="msc-knee__lines"></svg></div>
+          <div class="msc-knee__labels msc-knee__labels--glass" aria-hidden="true"><svg class="msc-knee__lines"></svg><span class="msc-pro__hud"><i></i>Live 3D model · Right shoulder</span><span class="msc-knee__tag" data-glass-label="acromion"><b>01</b><span><strong>Acromion</strong><small>Bony roof over the joint</small></span></span><span class="msc-knee__tag" data-glass-label="bursa"><b>02</b><span><strong>Subacromial bursa</strong><small>Cushion that lets tendons glide</small></span></span><span class="msc-knee__tag" data-glass-label="head"><b>03</b><span><strong>Head of the upper arm bone</strong><small>The ball of the joint</small></span></span><span class="msc-knee__tag" data-glass-label="humerus"><b>04</b><span><strong>Upper arm bone (humerus)</strong><small>Lifts and turns the arm</small></span></span><span class="msc-knee__tag" data-glass-label="clavicle"><b>05</b><span><strong>Collarbone (clavicle)</strong><small>Links the arm to the chest</small></span></span><span class="msc-knee__tag" data-glass-label="cuff"><b>06</b><span><strong>Rotator cuff</strong><small>Four muscles that steady the ball</small></span></span><span class="msc-knee__tag" data-glass-label="labrum"><b>07</b><span><strong>Socket &amp; labrum</strong><small>Shallow cup with a cartilage rim</small></span></span><span class="msc-knee__tag" data-glass-label="scapula"><b>08</b><span><strong>Shoulder blade (scapula)</strong><small>Anchor for the shoulder muscles</small></span></span></div>
         </div>
 
         <div class="msc-knee__copy">
@@ -54,7 +54,7 @@
         <div class="msc-knee__cue" aria-hidden="true"><span></span>Scroll to explore</div>
         <ol class="msc-knee__rail" aria-hidden="true"><li></li><li></li><li></li></ol>
       </div>
-      <p class="msc-knee__sr">Image summary: a translucent 3D view of the shoulder joint in glowing blue, with the worn ball-and-socket joint shown in red.</p>
+      <p class="msc-knee__sr">Animation summary: a translucent 3D shoulder joint in glowing blue sways slowly while the arm lifts and lowers, with the worn ball-and-socket joint glowing red. As you scroll, the arm eases out of the socket and a scan ring passes over the joint; then the view moves closer and the parts are named: collarbone, acromion, subacromial bursa, rotator cuff, socket and labrum, head of the upper arm bone, shoulder blade and upper arm bone.</p>
     </section>
 
     <!-- ON THIS PAGE -->
@@ -74,8 +74,8 @@
     <section class="section" id="overview" data-cd-section>
       <div class="container">
         <div class="cd-story">
-          <div class="cd-story__media reveal">
-            <div class="img-reveal"><img src="assets/img/life-golf.webp" alt="An older man playing golf on a sunny course, moving freely" loading="lazy"></div>
+          <div class="cd-story__media cd-story__media--light cd-story__media--wide reveal">
+            <div class="img-reveal"><img src="assets/img/cond/shoulder-surgery-alternative/overview-shoulder-pain.webp" width="1536" height="1024" alt="An older man in a yellow jumper wincing as he holds his painful shoulder, with a close-up circle showing the shoulder joint and rotator cuff inflamed in red" loading="lazy"></div>
             <figure class="cd-quote"><p>“Reaching, lifting and sleeping on your side again — without an operation.”</p><span>The goal of treatment</span></figure>
           </div>
           <div class="reveal stack" style="--d:.1s">
@@ -84,7 +84,6 @@
             <p>Imagine raising your shoulder where it stiffens with severe ache. What happens if this shoulder pain worsens and make you restless? You may be worried due to its worsening condition, and your physician has already recommended surgery as the option.</p>
               <p>No worries! Our regenerative treatments can heal your shoulder problems naturally without surgery.</p>
               <p>Before we go through the shoulder problems and their treatment, let us understand the anatomy of your shoulder.</p>
-              <figure><img src="assets/img/conditions/Shoulder-anatomy-01-1536x644-1-1024x429.jpg" alt="Shoulder-anatomy" loading="lazy"></figure>
             <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:30px">
               <a class="btn btn--plasma" href="#regenerative">How the treatment works <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
               <a class="link" href="#anatomy">Explore the shoulder</a>
@@ -143,15 +142,16 @@
         <div class="cd-bento">
           <article class="cd-bx cd-bx--hinge cd-bx--tear reveal">
             <div class="cd-bx__head"><span class="cd-bx__tag">01 · How it wears</span><h3>Wear in a shallow joint</h3><p>The shoulder trades stability for movement; years of use and old injuries can wear the cartilage, tendons and labrum together.</p></div>
-            <div class="cd-tear cd-tear--still">
+            <div class="cd-tear cd-tear--shoulder" data-glass3d data-module="assets/js/shoulder-wear-cause-3d.js?v=3" data-assets="assets/shoulder-hero/">
               <img class="cd-tear__still" src="assets/img/cond/shoulder-surgery-alternative/cause-3d.webp" alt="How it happens: a 3D close-up of the shoulder showing the worn ball-and-socket joint in red" width="1000" height="700" loading="lazy">
+              <canvas class="cd-tear__canvas" aria-hidden="true"></canvas>
               <div class="cd-tear__read">
                 <p class="cd-tear__deg cd-tear__deg--word" aria-hidden="true"><b>Use + time</b><small>The cause</small></p>
                 <ol class="cd-tear__steps" aria-label="Wear in a shallow joint">
-                  <li style="--i:0"><i>1</i><span>A shallow ball and socket</span></li>
-                  <li style="--i:1"><i>2</i><span>Tendons and labrum hold it steady</span></li>
-                  <li style="--i:2"><i>3</i><span>Wear and old injuries add up</span></li>
-                  <li style="--i:3" class="cd-tear__torn"><i>4</i><span>Pain and weakness reaching</span></li>
+                  <li style="--i:0" data-phase="1"><i>1</i><span>A shallow ball and socket</span></li>
+                  <li style="--i:1" data-phase="2"><i>2</i><span>Tendons and labrum hold it steady</span></li>
+                  <li style="--i:2" data-phase="3"><i>3</i><span>Wear and old injuries add up</span></li>
+                  <li style="--i:3" data-phase="4" class="cd-tear__torn"><i>4</i><span>Pain and weakness reaching</span></li>
                 </ol>
               </div>
               <span class="cd-tear__flag" aria-hidden="true">Worn shoulder joint</span>
@@ -166,9 +166,13 @@
           <article class="cd-bx cd-bx--wear reveal" style="--d:.16s">
             <div class="cd-wear__row">
               <div class="cd-bx__head"><span class="cd-bx__tag">03 · Wear</span><h3>Wears over time</h3><p>Repeated overhead use and age can wear the rotator cuff tendons and joint cartilage.</p></div>
+              <!-- healthy shoulder fading to the same shoulder with a frayed, torn rotator cuff tendon and back (CSS only, .cd-wearimg) -->
               <div class="cd-wear-photo cd-wear3d cd-wearimg">
-                <div class="cd-wearimg__stage"><img class="is-h" src="assets/img/area-shoulder.webp" alt="" width="900" height="1118" loading="lazy"><img class="is-w cd-xfilter" src="assets/img/area-shoulder.webp" alt="" width="900" height="1118" loading="lazy"></div>
-                <span class="cd-wear3d__state" aria-hidden="true"><span class="is-h">
+                <div class="cd-wearimg__stage">
+                  <img class="is-h" src="assets/img/cond/shoulder-surgery-alternative/shoulder-healthy.webp" alt="Healthy shoulder joint: smooth ball and socket with an intact rotator cuff tendon running over the top" width="788" height="844" loading="lazy">
+                  <img class="is-w" src="assets/img/cond/shoulder-surgery-alternative/shoulder-worn.webp" alt="The same shoulder worn over time: the rotator cuff tendon over the joint frayed and torn" width="792" height="843" loading="lazy">
+                </div>
+                <span class="cd-wear3d__state" aria-hidden="true"><span class="is-h">Healthy shoulder</span><span class="is-w">Worn shoulder</span></span>
               </div>
             </div>
             <ul class="cd-chips"><li>Overhead sport</li><li>Manual work</li><li>Age-related wear</li></ul>
@@ -187,13 +191,43 @@
             <ul class="cd-symptoms"><li>Pain</li><li>Stiffness</li><li>Weakness</li><li>Restricted reach</li><li>Clicking</li><li>Pain at night</li></ul>
           </div>
         </div>
+        <!-- everyday moments that often hurt (pictograms: Material Symbols, Apache-2.0); the pain point pulses red, the tile lifts on hover -->
+        <div class="cd-triggers">
+          <p class="cd-triggers__lead reveal"><span class="cd-triggers__dot" aria-hidden="true"></span>Everyday moments that often hurt</p>
+          <ul class="cd-triggers__list">
+            <li class="cd-trig reveal" style="--d:0.00s;--i:0" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M423.5-743.5Q400-767 400-800t23.5-56.5Q447-880 480-880t56.5 23.5Q560-833 560-800t-23.5 56.5Q513-720 480-720t-56.5-23.5ZM360-120v-480q-49-4-99-11t-98-18q-17-4-27.5-19t-5.5-32q5-17 21-25t34-4q70 15 145.5 22t149.5 7q74 0 149.5-7T775-709q18-4 34 4t21 25q5 17-5.5 32T797-629q-48 11-98 18t-99 11v480q0 17-11.5 28.5T560-80q-17 0-28.5-11.5T520-120v-200h-80v200q0 17-11.5 28.5T400-80q-17 0-28.5-11.5T360-120Z"/></svg></span>
+              <b>Reaching up high</b><span>Top shelves pinch the tendons under the roof</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.06s;--i:1" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M80-200q-17 0-28.5-11.5T40-240v-520q0-17 11.5-28.5T80-800q17 0 28.5 11.5T120-760v360h320v-240q0-33 23.5-56.5T520-720h240q66 0 113 47t47 113v320q0 17-11.5 28.5T880-200q-17 0-28.5-11.5T840-240v-80H120v80q0 17-11.5 28.5T80-200Zm115-275q-35-35-35-85t35-85q35-35 85-35t85 35q35 35 35 85t-35 85q-35 35-85 35t-85-35Z"/></svg></span>
+              <b>Lying on that side</b><span>Weight presses on the joint at night</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.12s;--i:2" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M240-240h480L480-420 240-240Zm185-444q-5 11-14.5 18t-22.5 7q-17 0-28.5-11.5T348-699q0-5 .5-8.5t2.5-7.5q17-38 52-61.5t77-23.5q58 0 99 40.5t41 98.5q0 47-27.5 84T520-526v36l344 258q8 5 12 13.5t4 18.5q0 17-11.5 28.5T840-160H120q-17 0-28.5-11.5T80-200q0-10 4-18.5T96-232l344-258v-70q0-17 12-28.5t29-11.5q25 0 42-18t17-43q0-25-17.5-42T480-720q-18 0-33 9.5T425-684Z"/></svg></span>
+              <b>Getting dressed</b><span>Reaching back into a sleeve or coat</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.18s;--i:3" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M240-80q-33 0-56.5-23.5T160-160v-480q0-33 23.5-56.5T240-720h80q0-66 47-113t113-47q66 0 113 47t47 113h80q33 0 56.5 23.5T800-640v480q0 33-23.5 56.5T720-80H240Zm160-640h160q0-33-23.5-56.5T480-800q-33 0-56.5 23.5T400-720Zm228.5 188.5Q640-543 640-560v-80h-80v80q0 17 11.5 28.5T600-520q17 0 28.5-11.5Zm-240 0Q400-543 400-560v-80h-80v80q0 17 11.5 28.5T360-520q17 0 28.5-11.5Z"/></svg></span>
+              <b>Lifting and carrying</b><span>Heavy bags pull on the cuff tendons</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.24s;--i:4" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="m350-292-40 69q-8 14-24.5 18.5T255-208q-14-8-18.5-24.5T240-263l186-321q-38-39-57-89t-19-103q0-26 4.5-52.5T370-880q6-15 22-19.5t30 3.5q14 8 18.5 24t-.5 32q-5 15-7.5 30.5T430-778q0 53 26 99.5t74 74.5l90 52q62 36 91 103.5T740-322q0 27-5 53.5T720-217q-6 16-22 20.5t-31-3.5q-14-8-19-24t0-33q5-16 7.5-31.5T658-320q0-32-9-62t-29-56L388-39q-8 14-24.5 18.5T333-24q-14-8-18.5-24.5T318-79l100-173-68-40Zm290-308q-33 0-56.5-23.5T560-680q0-33 23.5-56.5T640-760q33 0 56.5 23.5T720-680q0 33-23.5 56.5T640-600ZM540-800q-26 0-43-18t-17-42q0-26 18-43t42-17q26 0 43 18t17 42q0 26-18 43t-42 17Z"/></svg></span>
+              <b>Throwing or racquet sports</b><span>Fast overhead moves strain the cuff</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.30s;--i:5" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M480-160q-36 0-57 20t-77 20q-56 0-77-20t-57-20q-29 0-44 13.5T121-125q-16 4-28.5-7T80-160q0-17 12-29.5t27-20.5q17-9 36-19.5t57-10.5q56 0 77 20t57 20q36 0 57-20t77-20q56 0 77 20t57 20q36 0 57-20t77-20q38 0 57 10.5t36 19.5q15 8 27 20.5t12 29.5q0 17-12.5 28t-28.5 7q-32-8-47-21.5T748-160q-36 0-57 20t-77 20q-56 0-77-20t-57-20Zm0-180q-38 0-56.5 20T346-300q-59 0-78.5-20T212-340q-29 0-44 13.5T121-305q-16 4-28.5-7T80-340q0-17 12-29.5t27-20.5q17-9 36-19.5t57-10.5q56 0 77.5 20t56.5 20q36 0 57-20t77-20q56 0 77 20t57 20q36 0 57-20t77-20q38 0 57 10.5t36 19.5q15 8 27 20.5t12 29.5q0 17-12.5 28t-28.5 7q-32-8-47-21.5T748-340q-36 0-55.5 20T614-300q-57 0-77.5-20T480-340ZM276-504l133-133-40-40q-25-25-51.5-39.5T257-736q-20-4-34.5-19T208-790q0-21 15-35.5t35-12.5q54 5 93 22.5t77 55.5l256 256q-17 11-33 17.5t-37 6.5q-36 0-57-20t-77-20q-56 0-77 20t-57 20q-21 0-37-6.5T276-504Zm463-306.5q29 29.5 29 70.5 0 42-29 71t-71 29q-42 0-71-29t-29-71q0-41 29-70.5t71-29.5q42 0 71 29.5Z"/></svg></span>
+              <b>Swimming</b><span>Repeated strokes wear the tendons</span>
+            </li>
+          </ul>
+        </div>
         <div class="cd-problems">
           <article class="cd-problem reveal"><b>Rotator cuff tear</b><span>Biologic support for partial tears and tendinopathy.</span><a class="cd-problem__link" href="rotator-cuff-tear.html">Rotator cuff tear →</a></article>
-          <article class="cd-problem reveal" style="--d:.04s"><b>Labrum (SLAP) tear</b><span>Care for the cartilage rim that deepens the shoulder socket.</span><a class="cd-problem__link" href="shoulder-labrum-slap-tear.html">Labrum (SLAP) tear →</a></article>
-          <article class="cd-problem reveal" style="--d:.08s"><b>Shoulder impingement</b><span>Addressing pinched, inflamed tendons under the shoulder blade.</span><a class="cd-problem__link" href="shoulder-impingement.html">Shoulder impingement →</a></article>
-          <article class="cd-problem reveal" style="--d:.12s"><b>Frozen shoulder</b><span>Helping a stiff, painful capsule regain its range of movement.</span><a class="cd-problem__link" href="frozen-shoulder.html">Frozen shoulder →</a></article>
-          <article class="cd-problem reveal" style="--d:.16s"><b>Shoulder arthritis</b><span>Managing pain and stiffness in a wearing shoulder joint.</span><a class="cd-problem__link" href="shoulder-arthritis-treatment.html">Shoulder arthritis →</a></article>
-          <article class="cd-problem reveal"><b>Sports injuries</b><span>Sprains, strains and overuse injuries of the shoulder in active people.</span><a class="cd-problem__link" href="sports-injury-treatment.html">Sports injuries →</a></article>
+          <article class="cd-problem reveal" style="--d:0.04s"><b>Labrum (SLAP) tear</b><span>Care for the cartilage rim that deepens the shoulder socket.</span><a class="cd-problem__link" href="shoulder-labrum-slap-tear.html">Labrum (SLAP) tear →</a></article>
+          <article class="cd-problem reveal" style="--d:0.08s"><b>Shoulder impingement</b><span>Addressing pinched, inflamed tendons under the shoulder blade.</span><a class="cd-problem__link" href="shoulder-impingement.html">Shoulder impingement →</a></article>
+          <article class="cd-problem reveal" style="--d:0.12s"><b>Frozen shoulder</b><span>Helping a stiff, painful capsule regain its range of movement.</span><a class="cd-problem__link" href="frozen-shoulder.html">Frozen shoulder →</a></article>
+          <article class="cd-problem reveal" style="--d:0.16s"><b>Shoulder arthritis</b><span>Managing pain and stiffness in a wearing shoulder joint.</span><a class="cd-problem__link" href="shoulder-arthritis-treatment.html">Shoulder arthritis →</a></article>
+          <article class="cd-problem reveal" style="--d:0.20s"><b>Sports injuries</b><span>Sprains, strains and overuse injuries of the shoulder in active people.</span><a class="cd-problem__link" href="sports-injury-treatment.html">Sports injuries →</a></article>
         </div>
         <p class="cd-note reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg><span>Many people find their symptoms are worse first thing in the morning, after activity, or after sitting still for a long time.</span></p>
       </div>
@@ -219,7 +253,7 @@
             <div class="cd-option"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M14 6l4 4M5 15l-3 7 7-3 10-10-4-4z"/></svg></i><div><h3>Steroid injections</h3><p>Corticosteroid injections can give short-term relief, often for one to three weeks, and can have both local and wider side effects.</p><span class="cd-flag">Relief may last 1–3 weeks</span></div></div>
           </div>
           <figure class="cd-optvisual reveal" style="--d:.1s">
-            <div class="cd-optvisual__photo"><img src="assets/img/cond/shoulder-surgery-alternative/treatment.jpg" alt="Treatment options: A physiotherapist resting a hand on a patient's shoulder during an assessment" width="1000" height="1776" style="object-position:60% 50%" loading="lazy" decoding="async"></div>
+            <div class="cd-optvisual__photo"><img src="assets/img/cond/shoulder-surgery-alternative/treatment-shoulder-pain.webp" alt="Treatment options: an older man outdoors wincing as he grips his painful shoulder" width="600" height="600" style="object-position:52% 40%" loading="lazy" decoding="async"></div>
           </figure>
         </div>
       </div>

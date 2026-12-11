@@ -1,6 +1,6 @@
 
     <!-- HERO: scroll-driven photo + X-ray knee (assets/knee-hero/ — see embed/README-knee-hero.md) -->
-    <section class="msc-knee msc-knee--glass msc-knee--still" style="--still-x:60%" data-msc-knee aria-labelledby="msc-knee-title">
+    <section class="msc-knee msc-knee--glass msc-knee--pro" data-msc-knee data-glass3d data-module="assets/js/shoulder-joint-3d.js?v=8" data-assets="assets/shoulder-hero/" data-focus="cuff" data-left-keys="acromion bursa tendon head" data-phone-keys="supraspinatus infraspinatus subscapularis tendon head" aria-labelledby="msc-knee-title">
       <div class="msc-knee__pin">
         <div class="msc-knee__bg" aria-hidden="true">
           <i style="--x:6%;--y:18%;--s:120px;--t:19s;--dx:30px;--dy:-50px"></i><i style="--x:22%;--y:70%;--s:60px;--t:15s;--dx:-20px;--dy:-30px"></i>
@@ -11,7 +11,7 @@
 
         <div class="msc-knee__stage">
           <div class="msc-knee__photos"><img class="msc-knee__glassimg" src="assets/img/cond/rotator-cuff-tear/hero-3d.webp" width="1425" height="900" alt="Hero image: a glowing blue 3D X-ray view of the shoulder joint, with the rotator cuff tendons highlighted in red" fetchpriority="high" decoding="async"><canvas class="msc-knee__glass" data-glass-view="hero" aria-hidden="true"></canvas></div>
-          <div class="msc-knee__labels msc-knee__labels--glass" aria-hidden="true"><svg class="msc-knee__lines"></svg></div>
+          <div class="msc-knee__labels msc-knee__labels--glass" aria-hidden="true"><svg class="msc-knee__lines"></svg><span class="msc-pro__hud"><i></i>Live 3D model · Rotator cuff</span><span class="msc-knee__tag" data-glass-label="acromion"><b>01</b><span><strong>Acromion</strong><small>Bony roof the tendons pass under</small></span></span><span class="msc-knee__tag" data-glass-label="bursa"><b>02</b><span><strong>Subacromial bursa</strong><small>Cushion that lets the cuff glide</small></span></span><span class="msc-knee__tag" data-glass-label="tendon"><b>03</b><span><strong>Cuff tendon attachment</strong><small>Where many partial tears start</small></span></span><span class="msc-knee__tag" data-glass-label="head"><b>04</b><span><strong>Head of the upper arm bone</strong><small>The ball the cuff holds in place</small></span></span><span class="msc-knee__tag" data-glass-label="supraspinatus"><b>05</b><span><strong>Supraspinatus</strong><small>Lifts the arm; the most often torn</small></span></span><span class="msc-knee__tag" data-glass-label="subscapularis"><b>06</b><span><strong>Subscapularis</strong><small>Turns the arm inwards</small></span></span><span class="msc-knee__tag" data-glass-label="teresminor"><b>07</b><span><strong>Teres minor</strong><small>Helps turn the arm outwards</small></span></span><span class="msc-knee__tag" data-glass-label="infraspinatus"><b>08</b><span><strong>Infraspinatus</strong><small>Turns the arm outwards</small></span></span></div>
         </div>
 
         <div class="msc-knee__copy">
@@ -33,10 +33,10 @@
           </div>
 
           <div class="msc-knee__station msc-knee__station--end" data-from=".655" data-to="2">
-            <p class="msc-knee__eyebrow">Shoulder joint anatomy</p>
-            <ul class="msc-knee__chips" aria-label="Parts of the shoulder"><li>Shoulder blade (scapula)</li><li>Socket (glenoid)</li><li>Labrum</li><li>Head of the upper arm bone</li><li>Rotator cuff</li><li>Subacromial bursa</li><li>Capsule</li><li>Collarbone (clavicle)</li><li>Acromion</li></ul>
-            <h2 class="msc-knee__title">Every part, <em>working together.</em></h2>
-            <p class="msc-knee__text">Bone, cartilage, ligaments, tendons and muscle share the load of every movement. When one of them is worn or injured, the whole joint can become painful.</p>
+            <p class="msc-knee__eyebrow">Rotator cuff anatomy</p>
+            <ul class="msc-knee__chips" aria-label="Parts of the rotator cuff"><li>Supraspinatus</li><li>Subscapularis</li><li>Teres minor</li><li>Infraspinatus</li><li>Cuff tendons</li><li>Subacromial bursa</li><li>Acromion</li><li>Head of the upper arm bone</li></ul>
+            <h2 class="msc-knee__title">Four muscles, <em>one steady shoulder.</em></h2>
+            <p class="msc-knee__text">The four rotator cuff muscles and their tendons hold the ball of the upper arm in its socket and help you lift and turn the arm. A tear or worn tendon can make the shoulder painful and weak.</p>
             <div class="msc-knee__actions">
               <a class="msc-knee__btn" href="#candidate" data-msc-candidate>Am I a candidate? <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></i></a>
               <a class="msc-knee__btn msc-knee__btn--ghost" href="book-appointment.html?area=Shoulder">Book a consultation</a>
@@ -54,7 +54,7 @@
         <div class="msc-knee__cue" aria-hidden="true"><span></span>Scroll to explore</div>
         <ol class="msc-knee__rail" aria-hidden="true"><li></li><li></li><li></li></ol>
       </div>
-      <p class="msc-knee__sr">Image summary: a translucent 3D view of the shoulder joint in glowing blue, with the rotator cuff tendons shown in red.</p>
+      <p class="msc-knee__sr">Animation summary: a translucent 3D shoulder in glowing blue sways slowly while the arm lifts and lowers, with the four rotator cuff muscles glowing red and a red pulse where their tendons attach to the upper arm bone. As you scroll, the arm eases slightly out of the socket and a scan ring passes over the joint; then the view moves closer and the parts are named: acromion, subacromial bursa, cuff tendon attachment, head of the upper arm bone, supraspinatus, subscapularis, teres minor and infraspinatus.</p>
     </section>
 
     <!-- ON THIS PAGE -->
@@ -74,14 +74,16 @@
     <section class="section" id="overview" data-cd-section>
       <div class="container">
         <div class="cd-story">
-          <div class="cd-story__media reveal">
-            <div class="img-reveal"><img src="assets/img/life-golf.webp" alt="An older man playing golf on a sunny course, moving freely" loading="lazy"></div>
+          <div class="cd-story__media cd-story__media--light cd-story__media--wide reveal">
+            <div class="img-reveal"><img src="assets/img/cond/rotator-cuff-tear/cuff-pain-overview.webp" width="1535" height="1024" alt="An older man in a white t-shirt sitting on his bed, wincing as he holds his painful shoulder, with a close-up circle showing a torn rotator cuff tendon in red" loading="lazy"></div>
             <figure class="cd-quote"><p>“Reaching, lifting and sleeping on your side again — without an operation.”</p><span>The goal of treatment</span></figure>
           </div>
           <div class="reveal stack" style="--d:.1s">
-            <span class="eyebrow">Can it help my shoulder?</span>
-            <h2 class="h2">Are steroid shoulder injections or rotator cuff surgery the only options for rotator <em>cuff tear treatment?</em></h2>
-            <p><b>Medica Stem Cells Clinics offer a minimally invasive and safe </b><b>alternative</b><b> to rotator cuff surgery</b><b> or steroid injections to get your life back on track!</b></p>
+            <span class="eyebrow">Understanding the injury</span>
+            <h2 class="h2">What is a rotator cuff tear &amp; <em>rotator cuff injury?</em></h2>
+            <p>The rotator cuff is a group of muscles and tendons that wraps around the shoulder joint. It holds the upper arm bone steady in the shoulder blade's socket and helps you lift and turn the arm. Rotator cuff injuries are common and can lead to a partial or complete tear.</p>
+            <p>They are most common in older adults and in people who move the arm overhead, such as athletes, and can also follow a fall or a sudden pull. Conventional care focuses on the symptoms: ice, rest, painkillers and exercise, with surgery for a complete tear. Surgery means a long recovery and extensive rehabilitation, and results are not guaranteed.</p>
+            <p>There is another option: <b>regenerative therapy</b>. Treatments such as adipose-derived cell therapy and platelet-rich plasma (PRP) use your own body's cells to support healing, and doctors use them for a range of conditions.</p>
             <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:30px">
               <a class="btn btn--plasma" href="#regenerative">How the treatment works <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
               <a class="link" href="#anatomy">Explore the shoulder</a>
@@ -140,15 +142,16 @@
         <div class="cd-bento">
           <article class="cd-bx cd-bx--hinge cd-bx--tear reveal">
             <div class="cd-bx__head"><span class="cd-bx__tag">01 · How it tears</span><h3>Lifting under strain</h3><p>Lifting or reaching with a load pulls on the rotator cuff tendons; with age or repeated strain they can fray and tear.</p></div>
-            <div class="cd-tear cd-tear--still">
+            <div class="cd-tear cd-tear--shoulder" data-glass3d data-module="assets/js/cuff-tendon-fibres-3d.js?v=3">
               <img class="cd-tear__still" src="assets/img/cond/rotator-cuff-tear/cause-3d.webp" alt="How it happens: a 3D close-up of the shoulder showing the rotator cuff tendons in red" width="1000" height="700" loading="lazy">
+              <canvas class="cd-tear__canvas" aria-hidden="true"></canvas>
               <div class="cd-tear__read">
                 <p class="cd-tear__deg cd-tear__deg--word" aria-hidden="true"><b>Load + wear</b><small>The cause</small></p>
                 <ol class="cd-tear__steps" aria-label="Lifting under strain">
-                  <li style="--i:0"><i>1</i><span>Arm lifted away from the body</span></li>
-                  <li style="--i:1"><i>2</i><span>The cuff tendons take the load</span></li>
-                  <li style="--i:2"><i>3</i><span>Fraying from wear or a sudden pull</span></li>
-                  <li style="--i:3" class="cd-tear__torn"><i>4</i><span>Tendon torn at the bone</span></li>
+                  <li style="--i:0" data-phase="1"><i>1</i><span>Arm lifted away from the body</span></li>
+                  <li style="--i:1" data-phase="2"><i>2</i><span>The cuff tendons take the load</span></li>
+                  <li style="--i:2" data-phase="3"><i>3</i><span>Fraying from wear or a sudden pull</span></li>
+                  <li style="--i:3" data-phase="4" class="cd-tear__torn"><i>4</i><span>Tendon torn at the bone</span></li>
                 </ol>
               </div>
               <span class="cd-tear__flag" aria-hidden="true">Rotator cuff tear</span>
@@ -178,11 +181,40 @@
     <section class="section section--sand" id="problems" data-cd-section>
       <div class="container">
         <div class="section-head">
-          <div class="reveal"><span class="eyebrow">Common shoulder problems</span><h2 class="h2">When the shoulder <em>starts to complain.</em></h2></div>
+          <div class="reveal"><span class="eyebrow">Signs of a cuff tear</span><h2 class="h2">When lifting the arm <em>starts to hurt.</em></h2></div>
           <div class="reveal" style="--d:.1s">
-            <p class="lead">Shoulder problems can bring a mix of symptoms:</p>
-            <ul class="cd-symptoms"><li>Pain</li><li>Stiffness</li><li>Weakness</li><li>Restricted reach</li><li>Clicking</li><li>Pain at night</li></ul>
+            <p class="lead">A rotator cuff tear usually shows itself as:</p>
+            <ul class="cd-symptoms"><li>Pain on the outer shoulder</li><li>Pain lifting the arm</li><li>Weakness reaching up</li><li>Pain at night</li><li>Clicking or catching</li><li>Stiffness after rest</li></ul>
           </div>
+        </div>
+        <div class="cd-triggers">
+          <p class="cd-triggers__lead reveal"><span class="cd-triggers__dot" aria-hidden="true"></span>Moments that show up a torn cuff</p>
+          <ul class="cd-triggers__list">
+            <li class="cd-trig reveal" style="--d:0.00s;--i:0" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M324.5-404.5Q310-419 310-440t14.5-35.5Q339-490 360-490t35.5 14.5Q410-461 410-440t-14.5 35.5Q381-390 360-390t-35.5-14.5Zm240 0Q550-419 550-440t14.5-35.5Q579-490 600-490t35.5 14.5Q650-461 650-440t-14.5 35.5Q621-390 600-390t-35.5-14.5ZM480-160q134 0 227-93t93-227q0-24-3-46.5T786-570q-21 5-42 7.5t-44 2.5q-91 0-172-39T390-708q-32 78-91.5 135.5T160-486v6q0 134 93 227t227 93Zm0 80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Z"/></svg></span>
+              <b>Brushing your hair</b><span>Holding the arm up strains the cuff</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.06s;--i:1" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M240-200v20q0 25-17.5 42.5T180-120q-25 0-42.5-17.5T120-180v-286q0-7 1-14t3-13l75-213q8-24 29-39t47-15h410q26 0 47 15t29 39l75 213q2 6 3 13t1 14v286q0 25-17.5 42.5T780-120q-25 0-42.5-17.5T720-180v-20H240Zm-8-360h496l-42-120H274l-42 120Zm68 240q25 0 42.5-17.5T360-380q0-25-17.5-42.5T300-440q-25 0-42.5 17.5T240-380q0 25 17.5 42.5T300-320Zm360 0q25 0 42.5-17.5T720-380q0-25-17.5-42.5T660-440q-25 0-42.5 17.5T600-380q0 25 17.5 42.5T660-320Z"/></svg></span>
+              <b>Reaching for the seat belt</b><span>Twisting back pulls on the tendon</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.12s;--i:2" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M131.5-51.5Q120-63 120-80v-800q0-17 11.5-28.5T160-920q17 0 28.5 11.5T200-880v40h560v-40q0-17 11.5-28.5T800-920q17 0 28.5 11.5T840-880v800q0 17-11.5 28.5T800-40q-17 0-28.5-11.5T760-80v-40H200v40q0 17-11.5 28.5T160-40q-17 0-28.5-11.5ZM200-520h80v-120q0-17 11.5-28.5T320-680h160q17 0 28.5 11.5T520-640v120h240v-240H200v240Zm0 320h240v-120q0-17 11.5-28.5T480-360h160q17 0 28.5 11.5T680-320v120h80v-240H200v240Z"/></svg></span>
+              <b>Reaching a high cupboard</b><span>The arm feels weak at full stretch</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.18s;--i:3" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M160-120q-17 0-28.5-11.5T120-160q0-17 11.5-28.5T160-200h40v-560q0-33 23.5-56.5T280-840h400q33 0 56.5 23.5T760-760v560h40q17 0 28.5 11.5T840-160q0 17-11.5 28.5T800-120H160Zm520-80v-560H500v-44q44 8 72 41t28 77v444q0 29-19 51.5T533-163v-37h147ZM440-440q17 0 28.5-11.5T480-480q0-17-11.5-28.5T440-520q-17 0-28.5 11.5T400-480q0 17 11.5 28.5T440-440Z"/></svg></span>
+              <b>Pushing a heavy door</b><span>Pressing out loads the cuff</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.24s;--i:4" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M520-378q-97 0-142 11t-77 43L165-188q-11 11-27.5 11T109-188q-12-12-12-28.5t12-28.5l135-135q31-31 42.5-77.5T298-600q0-58 26-114t74-104q91-91 201-103t181 61q72 72 60 182T738-478q-48 48-104 74t-114 26ZM412-494q47 46 127 34t143-75q64-64 76.5-143.5T724-803q-48-48-125.5-36T456-763q-63 63-76.5 142.5T412-494ZM607-87q-47-47-47-113t47-113q47-47 113-47t113 47q47 47 47 113T833-87q-47 47-113 47T607-87Z"/></svg></span>
+              <b>Serving in tennis or padel</b><span>Overhead swings test the tendon</span>
+            </li>
+            <li class="cd-trig reveal" style="--d:0.30s;--i:5" tabindex="0">
+              <span class="cd-trig__ico"><svg class="cd-trig__pic" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M282-622 168-508q-11 11-27.5 11.5T112-508q-11-11-11.5-27.5T111-564l29-30-28-28q-12-12-12-28t12-28l56-56-29-30q-11-11-11-27.5t12-28.5q11-11 27.5-11.5T196-821l30 29 56-56q12-12 28-12t28 12l28 28 30-29q11-11 27.5-11t28.5 12q11 11 11 28t-11 28L338-678l340 340 114-114q11-11 27.5-11.5T848-452q11 11 11.5 27.5T849-396l-29 30 28 28q12 12 12 28t-12 28l-56 56 29 30q11 11 11 27.5T820-140q-11 11-27.5 11.5T764-139l-30-29-56 56q-12 12-28 12t-28-12l-28-28-30 29q-11 11-27.5 11T508-112q-11-11-11-28t11-28l114-114-340-340Z"/></svg></span>
+              <b>Overhead gym lifts</b><span>Presses load a torn tendon</span>
+            </li>
+          </ul>
         </div>
         <div class="cd-problems">
           <article class="cd-problem reveal"><b>Shoulder surgery alternative</b><span>Options to explore before or instead of a surgical repair.</span><a class="cd-problem__link" href="shoulder-surgery-alternative.html">Shoulder surgery alternative →</a></article>
@@ -204,10 +236,10 @@
           <p class="lead reveal" style="--d:.1s">Knee pain treatment aims to ease pain, address the cause, manage symptoms and improve how the shoulder works. Care at home usually starts with R.I.C.E.</p>
         </div>
         <div class="cd-rice" data-rice><!-- hover / tap a card to show its photo; the first is active by default (condition.js) -->
-          <article class="reveal is-active" tabindex="0" data-letter="R"><img class="cd-rice__img" src="assets/img/rice-rest.webp" width="900" height="600" alt="Older woman resting in an armchair at home" loading="lazy" decoding="async"><b><em>R</em>est</b><p>Avoid the movements that bring on the pain, and give the shoulder time to settle.</p></article>
-          <article class="reveal" style="--d:.06s" tabindex="0" data-letter="I"><img class="cd-rice__img" src="assets/img/rice-ice.webp" width="900" height="600" alt="Close-up of ice cubes" loading="lazy" decoding="async"><b><em>I</em>ce</b><p>10–20 minutes, two to three times a day, with a cloth between the ice and your skin.</p></article>
-          <article class="reveal" style="--d:.12s" tabindex="0" data-letter="C"><img class="cd-rice__img" src="assets/img/rice-compression.webp" width="900" height="600" alt="An elastic compression bandage" loading="lazy" decoding="async"><b><em>C</em>ompression</b><p>An elastic bandage can help to reduce swelling.</p></article>
-          <article class="reveal" style="--d:.18s" tabindex="0" data-letter="E"><img class="cd-rice__img" src="assets/img/rice-elevation.webp" width="900" height="600" alt="Legs raised and resting on the back of a sofa" loading="lazy" decoding="async"><b><em>E</em>levation</b><p>Raise the injured area above the level of your heart when resting, where practical.</p></article>
+          <article class="reveal is-active" tabindex="0" data-letter="R"><img class="cd-rice__img" src="assets/img/cond/rotator-cuff-tear/rice-rest.webp?v=2" width="900" height="600" alt="An older man resting in a lounge chair in a sunny garden" loading="lazy" decoding="async"><b><em>R</em>est</b><p>Avoid the movements that bring on the pain, and give the shoulder time to settle.</p></article>
+          <article class="reveal" style="--d:.06s" tabindex="0" data-letter="I"><img class="cd-rice__img" src="assets/img/cond/rotator-cuff-tear/rice-ice.webp?v=2" width="900" height="600" alt="A bag filled with cubed ice" loading="lazy" decoding="async"><b><em>I</em>ce</b><p>10–20 minutes, two to three times a day, with a cloth between the ice and your skin.</p></article>
+          <article class="reveal" style="--d:.12s" tabindex="0" data-letter="C"><img class="cd-rice__img" src="assets/img/cond/rotator-cuff-tear/rice-compression.webp" width="900" height="600" alt="Hands supporting a person's shoulder" loading="lazy" decoding="async"><b><em>C</em>ompression</b><p>An elastic bandage can help to reduce swelling.</p></article>
+          <article class="reveal" style="--d:.18s" tabindex="0" data-letter="E"><img class="cd-rice__img" src="assets/img/cond/rotator-cuff-tear/rice-elevation.webp" width="900" height="600" alt="A man resting on his back, propped on a pillow" loading="lazy" decoding="async"><b><em>E</em>levation</b><p>Rest propped up on pillows, rather than lying flat, so the shoulder sits comfortably.</p></article>
         </div>
         <div class="cd-options cd-options--photo">
           <div class="reveal">
@@ -216,7 +248,7 @@
             <div class="cd-option"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M14 6l4 4M5 15l-3 7 7-3 10-10-4-4z"/></svg></i><div><h3>Steroid injections</h3><p>Corticosteroid injections can give short-term relief, often for one to three weeks, and can have both local and wider side effects.</p><span class="cd-flag">Relief may last 1–3 weeks</span></div></div>
           </div>
           <figure class="cd-optvisual reveal" style="--d:.1s">
-            <div class="cd-optvisual__photo"><img src="assets/img/cond/rotator-cuff-tear/treatment.jpg" alt="Treatment options: A shoulder with supportive kinesiology tape, the arm raised" width="1000" height="1500" style="object-position:60% 50%" loading="lazy" decoding="async"></div>
+            <div class="cd-optvisual__photo"><img src="assets/img/cond/rotator-cuff-tear/treatment-shoulder-grip.webp" alt="Treatment options: an older man on a sofa holding his painful shoulder" width="960" height="960" style="object-position:78% 45%" loading="lazy" decoding="async"></div>
           </figure>
         </div>
       </div>
@@ -322,14 +354,6 @@
         <div class="section-head section-head--center"><div class="reveal"><span class="eyebrow">Questions patients ask</span><h2 class="h2">Before you <em>decide.</em></h2></div></div>
         <div data-cd-faq><!-- page-specific FAQs from the live page; the accordion is wired by condition.js -->
           <div class="acc cd-faq">
-            <div class="acc__item"><h2 class="acc__q" aria-expanded="false"><button type="button" style="flex:1;text-align:left;letter-spacing:inherit">What is a Rotator Cuff Tear &amp; Rotator Cuff injury?</button><i aria-hidden="true"></i></h2><div class="acc__a"><div>
-              <p>The rotator cuff is a musculotendinous structure formed mainly by muscles, tendons and ligaments that surrounds the shoulder joint. These structures facilitate to keep the two parts of the shoulder, the shoulder blade and the upper arm, stabilised. Sadly, rotator cuff injury is common and leads to a rotator cuff tear or a torn rotator cuff altogether.</p>
-              <p>Rotator cuff injury is prevalent in older adults and sportspersons, especially in athletes who repeatedly need to move their arms overhead. Traumatic injury to shoulder also sometimes causes rotator cuff tear. Conventional treatment for rotator cuff tear mainly focuses on managing symptoms. Doctors mostly suggest ice pack, rest, pain-killers and exercise to manage symptoms of pain. In cases of complete rotator cuff tear surgery is indicated. Surgery usually keeps you away from sports as it has a long downtime post-surgery and with extensive rehabilitation. Rehabilitation after surgery helps to strengthen the muscles and ligaments around the shoulder and results are not guaranteed and time-consuming.</p>
-              <p>While surgery and pain-killers have their uses, there is another treatment method that provides efficient pain relief, <b>Regenerative Therapy. </b>Regenerative Treatment method is often overlooked, but you may benefit from Regenerative Medicines like Adipose-derived Cell Therapy or Platelet Rich Plasma – PRP therapy.</p>
-              <p>Regenerative Therapy is an alternative treatment option and has been proven successful not just by scientist and researchers in labs, but also by doctors who utilise this treatment for a variety of conditions clinically.</p>
-              <figure><img src="assets/img/conditions/Shoulder-anatomy-02-scaled-1-1024x308.jpg" alt="Shoulder-anatomy-02-scaled" loading="lazy"></figure>
-            </div></div></div>
-
             <div class="acc__item"><h2 class="acc__q" aria-expanded="false"><button type="button" style="flex:1;text-align:left;letter-spacing:inherit">Two Types Of Rotator Cuff Tears</button><i aria-hidden="true"></i></h2><div class="acc__a"><div>
               <ul><li>A partial tear is when a tear does not completely sever the attachments to the bone.</li><li>A complete or full-thickness tear refers to a through and through the tear. It may be as small as a pinpoint or all involve all fibres of the muscle-tendon.</li><li>Complete tears have a detachment of the tendon from the attachment site and would not heal very well.</li></ul>
             </div></div></div>
